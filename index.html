@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexis_fff | Redes y sorteos de diamantes</title>
+<meta name="description" content="Todas las redes de Alexis_fff, canal de Free Fire. Sígame y entérese de los sorteos de diamantes.">
+<meta property="og:title" content="Alexis_fff">
+<meta property="og:description" content="Mis redes y mis sorteos de diamantes.">
+<meta property="og:image" content="https://casa3589ca.github.io/alexis/imagenes/compartir.jpg">
+<meta name="theme-color" content="#080203">
+<link rel="icon" href="imagenes/icono.png">
+<link rel="stylesheet" href="motor/estilos.css">
+</head>
+<body>
+<canvas id="humo" aria-hidden="true"></canvas>
+<main class="portada">
+  <canvas id="escena" role="img" aria-label="Personajes de Free Fire entre diamantes que caen"></canvas>
+  <div class="panel">
+    <img id="logo" class="logo" alt="" width="1000" height="1047">
+    <h1 id="canal"></h1>
+    <p class="frase" id="frase"></p>
+    <nav id="botones" aria-label="Redes sociales"></nav>
+  </div>
+</main>
+<div class="cinta" aria-hidden="true"><div id="cinta"></div></div>
+<section class="sorteo" id="sorteo">
+  <div class="premio-foto"><img id="s-foto" alt="Personaje junto a un cofre lleno de diamantes"></div>
+  <div class="premio-texto">
+    <h2 id="s-titulo"></h2>
+    <p class="premio" id="s-premio"></p>
+    <div id="s-reloj" class="reloj" role="timer"></div>
+    <ol id="s-pasos"></ol>
+    <a class="accion" id="s-link" target="_blank" rel="noopener noreferrer">Participar en el sorteo</a>
+    <p class="aviso">Nunca pido su contraseña ni códigos de su cuenta. Para entregar diamantes solo necesito el ID de jugador.</p>
+    <p class="chico"><a href="reglas-sorteo.html">Reglas del sorteo</a> <span id="s-aut"></span></p>
+  </div>
+</section>
+<section class="crew">
+  <h2>El parche</h2>
+  <div id="crew" tabindex="0" role="group" aria-label="Personajes"></div>
+</section>
+<section class="compartir">
+  <div>
+    <h2>Pásele la página a su escuadra</h2>
+    <p>Escanee el código con la cámara del celular o mande el link.</p>
+    <div class="fila"><button class="accion" id="compartir" type="button">Compartir página</button>
+    <button class="accion clara" id="bajar" type="button">Descargar QR</button></div>
+  </div>
+  <div class="qr"><canvas id="qr" role="img" aria-label="Código QR"></canvas><p id="qr-falta">Ponga un link y aquí sale su código QR.</p><p id="qr-nota" hidden></p></div>
+</section>
+<footer id="pie"></footer>
+<div id="mensaje" role="status"></div>
+<script src="EDITAR-AQUI.js"></script>
+<script src="motor/iconos.js"></script>
+<script src="motor/qr.js"></script>
+<script src="motor/humo.js"></script>
+<script src="motor/escena.js"></script>
+<script src="motor/programa.js"></script>
+</body>
+</html>

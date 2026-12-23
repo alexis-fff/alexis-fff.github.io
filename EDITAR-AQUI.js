@@ -9,7 +9,7 @@ window.PAGINA = {
   responsable: "",
 
   // Dirección de la página ya publicada, para el código QR.
-  direccion: "https://casa3589ca.github.io/alexis/",
+  direccion: "https://alexis-fff.github.io/",
 
   // Para agregar un botón, copie una línea y péguela debajo.
   // Iconos: youtube, tiktok, instagram, facebook, whatsapp, discord, telegram, twitch, kick, x, sorteo, enlace

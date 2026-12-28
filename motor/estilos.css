@@ -91,4 +91,22 @@ section{padding-block:68px}#cinta{font-size:21px}
 #crew{margin:0;padding:0 34px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#crew figure{flex:0 0 62vw;height:98vw;max-height:520px;scroll-snap-align:center}#crew figure:first-child figcaption{padding-left:30px}#crew figcaption{font-size:22px}
 .compartir{grid-template-columns:minmax(0,1fr);gap:48px}.qr{margin-inline:auto}
 }
+/* Avisos del sorteo */
+.letrero{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 6px 14px;padding:12px 14px;background:linear-gradient(100deg,#0a56c4,#0f72d6 50%,#0a56c4);border:2px solid #bdf0ff;color:#fff;font:900 25px/1 Sarpanch,Saira,Arial,sans-serif;text-decoration:none;transform:skewX(-10deg);position:relative;overflow:hidden;animation:late 1.8s ease-in-out infinite}
+.letrero>*{transform:skewX(10deg);position:relative}
+.letrero small{display:block;margin-top:6px;font:700 16px/1.15 Saira,Arial,sans-serif}
+.letrero i{flex:none;display:grid}.letrero svg{width:32px;height:32px;fill:#d8f7ff}
+.letrero::after{content:"";position:absolute;inset:0 auto 0 -40%;width:26%;background:rgb(255 255 255/.35);transform:skewX(-14deg);animation:brillo 3.2s ease-in infinite}
+.letrero:hover{background:#fff;color:#0a3f94}.letrero:hover svg{fill:#0a56c4}
+@keyframes late{50%{box-shadow:0 0 26px 5px #2fa8ff}}
+@keyframes brillo{0%,55%{left:-40%}100%{left:130%}}
+.lazos{display:none}
+.crew-titulo{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;padding:0 var(--lados);margin-bottom:34px}
+.crew .crew-titulo h2{padding:0;margin:0}.crew-titulo p{margin:12px 0 0;font-size:20px;font-weight:600}
+@media(min-width:1100px){
+.lazos{display:block}
+.lazos span{position:absolute;bottom:15vh;padding:15px 34px;background:linear-gradient(100deg,#0a56c4,#0f72d6);border-block:3px solid #bdf0ff;color:#fff;font:900 clamp(20px,1.9vw,32px)/1 Sarpanch,Arial,sans-serif;white-space:nowrap;box-shadow:0 10px 26px rgb(0 0 0/.55)}
+.lazos span:first-child{left:-12px;transform:rotate(-5deg)}.lazos span:last-child{right:-12px;transform:rotate(5deg)}
+}
+@media(max-width:899px){.letrero{font-size:clamp(19px,5.9vw,25px);gap:10px;padding:13px 8px}.letrero svg{width:26px;height:26px}.crew-titulo .accion{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

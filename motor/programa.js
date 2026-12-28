@@ -55,6 +55,10 @@ function armar(datos) {
   const S = P.sorteo; $('sorteo').hidden = !S.activo; clearInterval(reloj);
   if (S.activo) { txt('s-titulo', S.titulo); txt('s-premio', S.premio); txt('s-aut', S.autorizacion && 'Autorización Coljuegos: ' + S.autorizacion); $('s-foto').src = 'imagenes/' + S.foto; $('s-link').href = limpio(S.link) || '#'; const o = $('s-pasos'); o.textContent = ''; S.pasos.filter(Boolean).forEach(p => o.append(nodo('li', '', p))); pintarReloj(); reloj = setInterval(pintarReloj, 1000); }
   const G = $('crew'); G.textContent = ''; P.personajes.forEach((p, i) => { const f = nodo('figure'), m = nodo('img'); m.src = 'imagenes/' + p.foto; m.alt = p.nombre; m.onload = () => m.classList.toggle('ancha', m.naturalWidth > m.naturalHeight); f.style.setProperty('--g', [-9, 8, -6, 10][i % 4] + 'deg'); f.append(m, nodo('figcaption', '', p.nombre)); G.append(f); }); document.querySelector('.crew').hidden = !P.personajes.length;
+  // Avisos del sorteo: salen solo si el sorteo esta activo.
+  document.querySelectorAll('[data-sorteo]').forEach(e => { e.hidden = !S.activo; }); txt('crew-titulo', S.activo ? 'Sorteo de diamantes' : 'El parche');
+  document.querySelectorAll('.letrero i').forEach(i => i.replaceChildren(icono('sorteo')));
+  const W = P.botones.find(b => b.activo && b.icono === 'whatsapp' && limpio(b.link, b.icono)); if (W) $('crew-grupo').href = limpio(W.link, W.icono); else $('crew-grupo').hidden = true;
   pintarQR(); Escena.usar(P.personajes.map(p => 'imagenes/' + p.foto), C);
 }
 if ($('compartir')) {

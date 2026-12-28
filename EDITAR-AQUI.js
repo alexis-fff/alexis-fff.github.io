@@ -25,8 +25,8 @@ window.PAGINA = {
   // cierra: año-mes-día hora:minutos, hora de Colombia. Ejemplo: "2027-01-31 20:00"
   sorteo: {
     activo: true,
-    titulo: "Se regalan diamantes",
-    premio: "Diamantes de Free Fire para mis seguidores. Participar es gratis.",
+    titulo: "Diamantes, pases élite y más",
+    premio: "Diamantes, pases élite y más premios de Free Fire para mis seguidores. Participar es gratis.",
     cierra: "",
     link: "",
     foto: "premio.jpg",
@@ -50,6 +50,7 @@ window.PAGINA = {
   // Frases de la cinta que se mueve.
   cinta: [
     "Se regalan diamantes",
+    "Pases élite y más premios",
     "Participa Sorteos para seguidores",
     "Active la campanita  y sigame en todas las redes",
   ],

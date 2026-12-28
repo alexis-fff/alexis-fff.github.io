@@ -16,10 +16,12 @@
 <canvas id="humo" aria-hidden="true"></canvas>
 <main class="portada">
   <canvas id="escena" role="img" aria-label="Personajes de Free Fire entre diamantes que caen"></canvas>
+  <div class="lazos" data-sorteo aria-hidden="true"><span>Sorteo de diamantes</span><span>En mis redes sociales</span></div>
   <div class="panel">
     <img id="logo" class="logo" alt="" width="1000" height="1047">
     <h1 id="canal"></h1>
     <p class="frase" id="frase"></p>
+    <a class="letrero" data-sorteo href="#sorteo"><i></i><span>Sorteo de diamantes<small>En mis redes sociales. Participar es gratis</small></span><i></i></a>
     <nav id="botones" aria-label="Redes sociales"></nav>
   </div>
 </main>
@@ -37,7 +39,10 @@
   </div>
 </section>
 <section class="crew">
-  <h2>El parche</h2>
+  <div class="crew-titulo">
+    <div><h2 id="crew-titulo">El parche</h2><p data-sorteo>En mis redes sociales. Sígame en todas para participar.</p></div>
+    <a class="accion" id="crew-grupo" data-sorteo target="_blank" rel="noopener noreferrer">Entrar al grupo de WhatsApp</a>
+  </div>
   <div id="crew" tabindex="0" role="group" aria-label="Personajes"></div>
 </section>
 <section class="compartir">

@@ -14,11 +14,11 @@ window.PAGINA = {
   // Para agregar un botón, copie una línea y péguela debajo.
   // Iconos: youtube, tiktok, instagram, facebook, whatsapp, discord, telegram, twitch, kick, x, sorteo, enlace
   botones: [
-    { nombre: "YouTube", detalle: "Videos y directos", link: "https://www.youtube.com/@brayan_fff", icono: "youtube", activo: true },
+    { nombre: "YouTube", detalle: "Videos y directos", link: "https://www.youtube.com/channel/UCoE0Gjwvd4c0o0WCrdhkvdw", icono: "youtube", activo: true },
     { nombre: "Instagram", detalle: "Historias y avisos", link: "https://www.instagram.com/alexis_f.f.f/", icono: "instagram", activo: true },
     { nombre: "TikTok", detalle: "Clips y jugadas", link: "https://www.tiktok.com/@alexis_fff52", icono: "tiktok", activo: true },
     { nombre: "Facebook", detalle: "Página del canal", link: "", icono: "facebook", activo: true },
-    { nombre: "Grupo de WhatsApp", detalle: "Entre al parche", link: "", icono: "whatsapp", activo: true },
+    { nombre: "Grupo de WhatsApp", detalle: "Avisos de los sorteos", link: "https://chat.whatsapp.com/BOpJntiX0YbHt7SrYiQALA", icono: "whatsapp", activo: true },
     { nombre: "Discord", detalle: "Para armar escuadra", link: "", icono: "discord", activo: false },
   ],
 
